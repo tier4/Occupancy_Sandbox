@@ -1,0 +1,82 @@
+# ==============================================================================
+# Occupancy Sandbox .gitignore
+# ==============================================================================
+
+# ----- Python -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ----- Virtual Environments -----
+venv/
+ENV/
+env/
+.venv/
+cuml_venv/
+
+# ----- IDE / Editor -----
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ----- Jupyter -----
+.ipynb_checkpoints/
+
+# ----- Data & Model Files (large) -----
+data/
+*.npy
+*.pth
+*.pt
+*.ckpt
+*.bin
+*.onnx
+*.engine
+*.trt
+
+# ----- Generated Output -----
+visualizations/
+outputs/
+work_dirs/
+mlruns/
+
+# ----- Environment Config (private, machine-specific) -----
+tools/gt_generators/env_config.local.yaml
+
+# ----- External Dependencies (separate git repos) -----
+anyup/
+dinov3clip/
+trt-sam3/
+
+# ----- Build Artifacts -----
+*.o
+*.a
+*.dylib
+CMakeCache.txt
+CMakeFiles/
+
+# ----- OS -----
+.DS_Store
+Thumbs.db
+
+# ----- Logs -----
+*.log

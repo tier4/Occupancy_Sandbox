@@ -1,0 +1,26 @@
+# Environment Configuration for GT Generators
+# This file contains paths to Python environments for each generator.
+# Copy this to env_config.local.yaml and modify paths for your system.
+#
+# Supported formats:
+#   - Absolute path to virtualenv: /path/to/venv
+#   - Conda environment name: my_conda_env
+#   - Empty string: use current/system Python
+
+# Feature generators
+featup: ""           # e.g., /home/user/envs/gausstr
+dinotxt: ""          # e.g., /home/user/envs/dinov3
+dinov3: ""           # e.g., /home/user/envs/dinov3
+text_prototypes: ""  # e.g., /home/user/envs/dinov3
+
+# Segmentation generators
+grounded_sam2: ""    # e.g., /home/user/envs/gausstr
+sam3: ""             # e.g., /home/user/envs/sam3
+sam3_trt: "/mnt/nvme0/Occupancy_Sandbox/trt-sam3/.venv"  # TensorRT-accelerated SAM3
+sam3_t4_trt: "/mnt/nvme0/Occupancy_Sandbox/trt-sam3/.venv"  # TRT SAM3 for T4 datasets
+
+# Depth generators
+metric3d: ""         # e.g., /home/user/envs/gausstr
+da3: ""              # e.g., /home/user/envs/da3
+unidepth: ""         # e.g., /home/user/envs/unidepth
+moge: ""             # e.g., /home/user/envs/moge
